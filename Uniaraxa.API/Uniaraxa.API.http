@@ -1,0 +1,30 @@
+@Uniaraxa.API_HostAddress = http://localhost:5053
+
+### Listar jogos
+GET {{Uniaraxa.API_HostAddress}}/api/jogos
+Accept: application/json
+
+### Cadastrar jogo
+POST {{Uniaraxa.API_HostAddress}}/api/jogos
+Content-Type: application/json
+
+{
+  "titulo": "Minecraft",
+  "genero": "Aventura",
+  "anoLancamento": 2011,
+  "desenvolvedora": "Mojang",
+  "preco": 99.90,
+  "ativo": true
+}
+
+### Jogos ativos
+GET {{Uniaraxa.API_HostAddress}}/api/jogos/ativos
+Accept: application/json
+
+### Buscar por gênero
+GET {{Uniaraxa.API_HostAddress}}/api/jogos/genero/Aventura
+Accept: application/json
+
+### Faixa de preço
+GET {{Uniaraxa.API_HostAddress}}/api/jogos/preco?minimo=0&maximo=100
+Accept: application/json
